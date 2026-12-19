@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Конструктор мемов МемМастер: выберите шаблон, добавьте текст и перетащите стикеры мышью на холст.">
+  <title>Конструктор мемов — МемМастер</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="МемМастер — на главную">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>МемМастер</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню">Меню</button>
+      <nav class="main-nav" id="main-nav" aria-label="Основное меню">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">О проекте</a></li>
+          <li><a href="templates.html">Шаблоны</a></li>
+          <li><a href="constructor.html" aria-current="page">Конструктор</a></li>
+          <li><a href="gallery.html">Галерея</a></li>
+          <li><a href="tips.html">Советы</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container page-layout">
+    <aside class="sidebar" aria-label="Дополнительная навигация">
+      <nav class="side-card side-nav" aria-label="На этой странице">
+        <h2>На этой странице</h2>
+        <ul>
+          <li><a href="#constructor-hero">Конструктор</a></li>
+          <li><a href="#builder">Создание мема</a></li>
+          <li><a href="#send-meme">Отправить идею</a></li>
+        </ul>
+      </nav>
+      <div class="side-card">
+        <h2>Подсказка</h2>
+        <p class="side-note">Перетаскивайте стикеры мышью на холст мема. Двойной клик по стикеру переносит его в набор/палитру.</p>
+      </div>
+    </aside>
+
+    <main class="content" id="main-content">
+
+      <section class="page-hero" id="constructor-hero">
+        <p class="tag">Интерактив</p>
+        <h1>Конструктор мема</h1>
+        <p class="lead">Выберите шаблон, напишите текст и перетащите стикеры на картинку. Стикеры можно перетаскивать мышью — это основной интерактив страницы.</p>
+      </section>
+
+      <section class="section" id="builder" aria-labelledby="builder-title">
+        <h2 id="builder-title">Создание мема</h2>
+        <p class="section-intro">1) Выберите шаблон. 2) Введите текст. 3) Перетащите стикеры на холст (или двойным кликом — в набор).</p>
+
+        <div class="builder">
+          <div class="builder-panel">
+            <h3>1. Текст</h3>
+            <div class="field">
+              <label for="meme-top-text">Верхний текст</label>
+              <input type="text" id="meme-top-text" name="meme-top-text" maxlength="60" value="КОГДА СДАЛ ПРОЕКТ" placeholder="Введите верхний текст">
+              <span class="field-hint">Короткая фраза читается лучше всего.</span>
+            </div>
+            <div class="field">
+              <label for="meme-bottom-text">Нижний текст</label>
+              <input type="text" id="meme-bottom-text" name="meme-bottom-text" maxlength="60" value="И ВСЁ ЗАРАБОТАЛО С ПЕРВОГО РАЗА" placeholder="Введите нижний текст">
+            </div>
+
+            <h3 id="stickers-title">2. Стикеры (перетащите на холст)</h3>
+            <p class="meta">Зажмите стикер левой кнопкой мыши и перетащите на картинку.</p>
+            <ul class="palette" id="sticker-palette" aria-labelledby="stickers-title">
+              <li class="palette-item" data-sticker="😂" data-sticker-name="Смех" tabindex="0">
+                <span class="drag-handle" aria-hidden="true">⋮⋮</span>
+                <span class="item-label">😂 Смех</span>
+                <span class="item-sub">стикер</span>
+              </li>
+              <li class="palette-item" data-sticker="🔥" data-sticker-name="Огонь" tabindex="0">
+                <span class="drag-handle" aria-hidden="true">⋮⋮</span>
+                <span class="item-label">🔥 Огонь</span>
+                <span class="item-sub">стикер</span>
+              </li>
+              <li class="palette-item" data-sticker="💀" data-sticker-name="Череп" tabindex="0">
+                <span class="drag-handle" aria-hidden="true">⋮⋮</span>
+                <span class="item-label">💀 Череп</span>
+                <span class="item-sub">стикер</span>
+              </li>
+              <li class="palette-item" data-sticker="👍" data-sticker-name="Лайк" tabindex="0">
+                <span class="drag-handle" aria-hidden="true">⋮⋮</span>
+                <span class="item-label">👍 Лайк</span>
+                <span class="item-sub">стикер</span>
+              </li>
+              <li class="palette-item" data-sticker="✨" data-sticker-name="Блеск" tabindex="0">
+                <span class="drag-handle" aria-hidden="true">⋮⋮</span>
+                <span class="item-label">✨ Блеск</span>
+                <span class="item-sub">стикер</span>
+              </li>
+              <li class="palette-item" data-sticker="😎" data-sticker-name="Круто" tabindex="0">
+                <span class="drag-handle" aria-hidden="true">⋮⋮</span>
+                <span class="item-label">😎 Круто</span>
+                <span class="item-sub">стикер</span>
+              </li>
+            </ul>
+
+            <h3 style="margin-top:18px;">Набор выбранных стикеров</h3>
+            <p class="meta">Сюда можно перетащить стикеры, которые хотите использовать.</p>
+            <ul class="canvas-dropzone" id="sticker-dropzone" aria-label="Набор выбранных стикеров">
+              <li class="empty-hint">Перетащите стикеры сюда</li>
+            </ul>
+          </div>
+
+          <div class="canvas-wrap">
+            <h3>3. Холст мема</h3>
+            <p class="meta">Перетащите стикер из палитры прямо на картинку.</p>
+            <div class="meme-canvas" id="meme-canvas" aria-label="Холст мема">
+              <img id="meme-bg" class="canvas-bg" src="img/tpl-success.svg" alt="Шаблон мема: Успех" width="800" height="800">
+              <div class="meme-stickers-layer" id="meme-stickers-layer" aria-hidden="true"></div>
+              <div class="meme-text top" id="meme-text-top">КОГДА СДАЛ ПРОЕКТ</div>
+              <div class="meme-text bottom" id="meme-text-bottom">И ВСЁ ЗАРАБОТАЛО С ПЕРВОГО РАЗА</div>
+            </div>
+
+            <div class="builder-actions">
+              <button type="button" class="btn btn-secondary" id="clear-stickers">Убрать стикеры с холста</button>
+              <button type="button" class="btn btn-secondary" id="reset-meme">Сбросить мем</button>
+            </div>
+
+            <h3 style="margin-top:20px;">4. Выберите шаблон</h3>
+            <div class="template-picker" id="template-picker">
+              <button type="button" class="template-pick" data-src="img/tpl-success.svg" data-name="Успех" aria-pressed="true" aria-label="Шаблон Успех">
+                <img src="img/tpl-success.svg" alt="" width="800" height="800"><span>Успех</span>
+              </button>
+              <button type="button" class="template-pick" data-src="img/tpl-cat.svg" data-name="Кот" aria-pressed="false" aria-label="Шаблон Кот">
+                <img src="img/tpl-cat.svg" alt="" width="800" height="800"><span>Кот</span>
+              </button>
+              <button type="button" class="template-pick" data-src="img/tpl-drake.svg" data-name="Выбор" aria-pressed="false" aria-label="Шаблон Выбор">
+                <img src="img/tpl-drake.svg" alt="" width="800" height="800"><span>Выбор</span>
+              </button>
+              <button type="button" class="template-pick" data-src="img/tpl-fine.svg" data-name="This is fine" aria-pressed="false" aria-label="Шаблон This is fine">
+                <img src="img/tpl-fine.svg" alt="" width="800" height="800"><span>This is fine</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="send-meme" aria-labelledby="send-title">
+        <h2 id="send-title">Отправить идею мема</h2>
+        <p class="section-intro">Заполните форму — описание мема и выбранные стикеры будут подставлены в письмо автоматически.</p>
+        <form class="feedback-form" data-validate="true" data-form-name="Идея мема из конструктора" action="mailto:alekseeva.ksenia.study@mail.ru" method="post" enctype="text/plain" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="meme-name">Ваше имя <span class="required-mark">*</span></label>
+              <input type="text" id="meme-name" name="name" required minlength="2" autocomplete="name" placeholder="Например: Ксения">
+              <span class="error-message" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="meme-email">E-mail <span class="required-mark">*</span></label>
+              <input type="email" id="meme-email" name="email" required autocomplete="email" placeholder="name@example.ru">
+              <span class="error-message" aria-live="polite"></span>
+            </div>
+            <div class="field field-full">
+              <label for="meme-title">Название мема</label>
+              <input type="text" id="meme-title" name="meme_title" placeholder="Например: Когда дедлайн завтра">
+              <span class="field-hint">Необязательное поле.</span>
+            </div>
+            <div class="field field-full">
+              <label for="meme-plan">Описание мема (заполняется из конструктора)</label>
+              <textarea id="meme-plan" name="meme_plan" rows="4" placeholder="Здесь появится описание вашего мема"></textarea>
+              <span class="field-hint">Поле обновляется автоматически, но вы можете дописать детали вручную.</span>
+            </div>
+            <div class="field field-full">
+              <div class="checkbox-row">
+                <input type="checkbox" id="meme-consent" name="consent" required>
+                <label for="meme-consent">Я согласен(на) на отправку сообщения на e-mail <span class="required-mark">*</span></label>
+              </div>
+              <span class="error-message" aria-live="polite"></span>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary">Отправить идею на e-mail</button>
+          <div class="form-status" aria-live="polite"></div>
+        </form>
+      </section>
+
+    </main>
+  </div>
+
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <h2>МемМастер</h2>
+        <p>Учебный проект-конструктор мемов: выбирайте шаблон, добавляйте текст и стикеры, сохраняйте идею и делитесь настроением.</p>
+        <ul class="footer-contact">
+          <li><strong>Разработчик:</strong> Алексеева Ксения Аликовна</li>
+          <li><strong>E-mail:</strong> <a href="mailto:alekseeva.ksenia.study@mail.ru">alekseeva.ksenia.study@mail.ru</a></li>
+        </ul>
+      </div>
+      <div class="footer-nav-wrap">
+        <h2>Разделы сайта</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">О проекте</a></li>
+          <li><a href="templates.html">Шаблоны</a></li>
+          <li><a href="constructor.html">Конструктор</a></li>
+          <li><a href="gallery.html">Галерея</a></li>
+          <li><a href="tips.html">Советы</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="footer-form-wrap">
+        <h2>Обратная связь</h2>
+        <p>Есть идея для шаблона или нашли ошибку? Напишите нам.</p>
+        <form class="footer-form" data-validate="true" data-form-name="Форма в подвале" action="mailto:alekseeva.ksenia.study@mail.ru" method="post" enctype="text/plain" novalidate>
+          <div class="field">
+            <label for="footer-name">Имя <span class="required-mark">*</span></label>
+            <input type="text" id="footer-name" name="name" required minlength="2" autocomplete="name" placeholder="Ваше имя">
+            <span class="error-message" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="footer-email">E-mail <span class="required-mark">*</span></label>
+            <input type="email" id="footer-email" name="email" required autocomplete="email" placeholder="name@example.ru">
+            <span class="error-message" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="footer-message">Сообщение <span class="required-mark">*</span></label>
+            <textarea id="footer-message" name="message" required minlength="10" rows="4" placeholder="Ваш вопрос или предложение"></textarea>
+            <span class="error-message" aria-live="polite"></span>
+          </div>
+          <button type="submit" class="btn btn-primary">Отправить сообщение</button>
+          <div class="form-status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 «МемМастер». Учебный проект по веб-разработке.</p>
+      <p>Сделано для практики HTML, CSS и JavaScript.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

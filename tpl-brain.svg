@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#f6dfe2"/><stop offset="100%" stop-color="#e8b7c0"/>
+  </linearGradient></defs>
+  <rect width="800" height="800" fill="url(#g)"/>
+  <path d="M260 280 C200 280 170 340 190 390 C150 410 150 470 190 500 C180 560 230 600 290 590 C320 640 390 650 430 610 C490 630 560 600 560 540 C610 520 620 450 580 420 C610 360 570 290 500 300 C470 250 400 240 360 270 C330 250 290 255 260 280 Z" fill="#f2a8b8" stroke="#d88798" stroke-width="8"/>
+  <path d="M330 320 C360 300 400 310 420 340 C450 320 490 340 490 380 C520 390 520 440 490 460 C500 500 460 530 420 510 C400 540 350 540 330 510 C290 520 260 490 270 450 C240 430 250 380 280 370 C270 340 300 320 330 320 Z" fill="none" stroke="#d88798" stroke-width="6"/>
+  <text x="400" y="430" font-family="Arial,sans-serif" font-size="44" fill="#b85f74" text-anchor="middle" font-weight="700">BIG BRAIN</text>
+  <rect x="0" y="700" width="800" height="100" fill="rgba(0,0,0,0.25)"/>
+  <text x="400" y="762" font-family="Arial, sans-serif" font-size="28" fill="#ffffff" text-anchor="middle">Большой мозг</text>
+</svg>

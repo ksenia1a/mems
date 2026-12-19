@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="МемМастер — простой конструктор мемов: выбирайте шаблон, добавляйте текст и стикеры, создавайте свой мем онлайн.">
+  <title>МемМастер — конструктор мемов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="МемМастер — на главную">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>МемМастер</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню">Меню</button>
+      <nav class="main-nav" id="main-nav" aria-label="Основное меню">
+        <ul>
+          <li><a href="index.html" aria-current="page">Главная</a></li>
+          <li><a href="about.html">О проекте</a></li>
+          <li><a href="templates.html">Шаблоны</a></li>
+          <li><a href="constructor.html">Конструктор</a></li>
+          <li><a href="gallery.html">Галерея</a></li>
+          <li><a href="tips.html">Советы</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container page-layout">
+    <aside class="sidebar" aria-label="Дополнительная навигация">
+      <nav class="side-card side-nav" aria-label="На этой странице">
+        <h2>На этой странице</h2>
+        <ul>
+          <li><a href="#hero">Приветствие</a></li>
+          <li><a href="#features">Возможности</a></li>
+          <li><a href="#how">Как это работает</a></li>
+          <li><a href="#popular">Популярные шаблоны</a></li>
+          <li><a href="#cta">Начать создание</a></li>
+        </ul>
+      </nav>
+      <div class="side-card">
+        <h2>Подсказка</h2>
+        <p class="side-note">Хороший мем — это понятная картинка, короткий текст и узнаваемая ситуация. Не перегружайте изображение лишними деталями.</p>
+      </div>
+    </aside>
+
+    <main class="content" id="main-content">
+      <section class="page-hero" id="hero">
+        <div class="hero-layout">
+          <div>
+            <p class="tag">Конструктор мемов</p>
+            <h1>МемМастер — собирай мемы быстро и просто</h1>
+            <p class="lead">Выбирайте шаблон, придумывайте текст, перетаскивайте стикеры и собирайте мем за пару минут. Никаких сложных редакторов — только идея и немного настроения.</p>
+            <div class="btn-row">
+              <a class="btn btn-primary" href="constructor.html">Открыть конструктор</a>
+              <a class="btn btn-secondary" href="templates.html">Смотреть шаблоны</a>
+            </div>
+          </div>
+          <figure class="figure">
+            <img class="hero-image" src="tpl-success.svg" alt="Пример шаблона мема с радостным персонажем и надписью Success" width="800" height="800">
+            <figcaption>Один шаблон — десятки смешных идей.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="features" aria-labelledby="features-title">
+        <h2 id="features-title">Что умеет МемМастер</h2>
+        <p class="section-intro">Сайт сочетает понятный интерфейс и полезные функции для быстрого создания мемов.</p>
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🖼️</div>
+            <h3>Шаблоны</h3>
+            <p>Подборка популярных форматов: классика, реакция, коты, неожиданность и другие.</p>
+            <p><a href="templates.html">Перейти к шаблонам</a></p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🖱️</div>
+            <h3>Drag-and-drop</h3>
+            <p>Перетаскивайте стикеры мышью прямо на холст мема и собирайте свой вариант.</p>
+            <p><a href="constructor.html">Попробовать конструктор</a></p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">💬</div>
+            <h3>Обратная связь</h3>
+            <p>Отправьте идею для нового шаблона или отзыв через форму на сайте.</p>
+            <p><a href="contacts.html">Написать нам</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="how" aria-labelledby="how-title">
+        <h2 id="how-title">Как это работает</h2>
+        <ol class="steps">
+          <li><strong>Выберите шаблон.</strong> Откройте каталог и подберите картинку под свою ситуацию.</li>
+          <li><strong>Добавьте текст.</strong> Напишите верхнюю и нижнюю подпись прямо в конструкторе.</li>
+          <li><strong>Перетащите стикеры.</strong> Добавьте эмоции и акценты с помощью drag-and-drop.</li>
+          <li><strong>Отправьте идею.</strong> Сохраните описание мема и отправьте его через форму.</li>
+        </ol>
+      </section>
+
+      <section class="section" id="popular" aria-labelledby="popular-title">
+        <h2 id="popular-title">Популярные шаблоны</h2>
+        <p class="section-intro">Несколько форматов, которые подходят для большинства ситуаций.</p>
+        <div class="grid-3">
+          <article class="card">
+            <img src="tpl-cat.svg" alt="Шаблон мема с котом за столом" width="800" height="800">
+            <h3>Кот за столом</h3>
+            <p>Когда ситуация странная, но ты всё равно участвуешь.</p>
+          </article>
+          <article class="card">
+            <img src="tpl-drake.svg" alt="Шаблон мема с выбором" width="800" height="800">
+            <h3>Выбор</h3>
+            <p>Идеально для сравнения «так не надо» и «вот так лучше».</p>
+          </article>
+          <article class="card">
+            <img src="tpl-fine.svg" alt="Шаблон мема «This is fine»" width="800" height="800">
+            <h3>This is fine</h3>
+            <p>Когда всё под контролем. Ну… почти.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="cta" aria-labelledby="cta-title">
+        <h2 id="cta-title">Готовы сделать свой мем?</h2>
+        <p>Откройте конструктор, выберите шаблон и добавьте свою подпись. Получится быстро и понятно.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="constructor.html">Перейти в конструктор</a>
+          <a class="btn btn-secondary" href="tips.html">Прочитать советы</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <h2>МемМастер</h2>
+        <p>Учебный проект-конструктор мемов: выбирайте шаблон, добавляйте текст и стикеры, сохраняйте идею и делитесь настроением.</p>
+        <ul class="footer-contact">
+          <li><strong>Разработчик:</strong> Алексеева Ксения Аликовна</li>
+          <li><strong>E-mail:</strong> <a href="mailto:alekseeva.ksenia.study@mail.ru">alekseeva.ksenia.study@mail.ru</a></li>
+        </ul>
+      </div>
+      <div class="footer-nav-wrap">
+        <h2>Разделы сайта</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">О проекте</a></li>
+          <li><a href="templates.html">Шаблоны</a></li>
+          <li><a href="constructor.html">Конструктор</a></li>
+          <li><a href="gallery.html">Галерея</a></li>
+          <li><a href="tips.html">Советы</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="footer-form-wrap">
+        <h2>Обратная связь</h2>
+        <p>Есть идея для шаблона или нашли ошибку? Напишите нам.</p>
+        <form class="footer-form" data-validate="true" data-form-name="Форма в подвале" action="mailto:alekseeva.ksenia.study@mail.ru" method="post" enctype="text/plain" novalidate>
+          <div class="field">
+            <label for="footer-name">Имя <span class="required-mark">*</span></label>
+            <input type="text" id="footer-name" name="name" required minlength="2" autocomplete="name" placeholder="Ваше имя">
+            <span class="error-message" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="footer-email">E-mail <span class="required-mark">*</span></label>
+            <input type="email" id="footer-email" name="email" required autocomplete="email" placeholder="name@example.ru">
+            <span class="error-message" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="footer-message">Сообщение <span class="required-mark">*</span></label>
+            <textarea id="footer-message" name="message" required minlength="10" rows="4" placeholder="Ваш вопрос или предложение"></textarea>
+            <span class="error-message" aria-live="polite"></span>
+          </div>
+          <button type="submit" class="btn btn-primary">Отправить сообщение</button>
+          <div class="form-status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 «МемМастер». Учебный проект по веб-разработке.</p>
+      <p>Сделано для практики HTML, CSS и JavaScript.</p>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>

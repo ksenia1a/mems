@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Каталог шаблонов мемов: классика, реакция, животные, учеба. Поиск и фильтр по категориям.">
+  <title>Шаблоны мемов — МемМастер</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="МемМастер — на главную">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>МемМастер</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню">Меню</button>
+      <nav class="main-nav" id="main-nav" aria-label="Основное меню">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">О проекте</a></li>
+          <li><a href="templates.html" aria-current="page">Шаблоны</a></li>
+          <li><a href="constructor.html">Конструктор</a></li>
+          <li><a href="gallery.html">Галерея</a></li>
+          <li><a href="tips.html">Советы</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container page-layout">
+    <aside class="sidebar" aria-label="Дополнительная навигация">
+      <nav class="side-card side-nav" aria-label="На этой странице">
+        <h2>На этой странице</h2>
+        <ul>
+          <li><a href="#templates-hero">Каталог шаблонов</a></li>
+          <li><a href="#search">Поиск и фильтр</a></li>
+          <li><a href="#list">Список шаблонов</a></li>
+          <li><a href="#note">Как выбрать</a></li>
+        </ul>
+      </nav>
+      <div class="side-card">
+        <h2>Подсказка</h2>
+        <p class="side-note">Хороший мем — это понятная картинка, короткий текст и узнаваемая ситуация. Не перегружайте изображение лишними деталями.</p>
+      </div>
+    </aside>
+
+    <main class="content" id="main-content">
+
+      <section class="page-hero" id="templates-hero">
+        <p class="tag">Каталог</p>
+        <h1>Шаблоны мемов</h1>
+        <p class="lead">Выберите основу для своего мема. Используйте поиск и фильтр, чтобы быстро найти нужный формат.</p>
+      </section>
+
+      <section class="section" id="search" aria-labelledby="search-title">
+        <h2 id="search-title">Поиск по шаблонам</h2>
+        <p class="section-intro">Введите название или ключевое слово (например, «кот», «выбор», «учёба») или выберите категорию.</p>
+        <div class="filter-bar">
+          <div class="field">
+            <label for="template-search">Поиск шаблона</label>
+            <input type="text" id="template-search" name="template-search" placeholder="Например: кот" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="template-category">Категория</label>
+            <select id="template-category" name="template-category">
+              <option value="all">Все категории</option>
+              <option value="classic">Классика</option>
+              <option value="animals">Животные</option>
+              <option value="study">Учёба</option>
+              <option value="reaction">Реакция</option>
+            </select>
+          </div>
+          <div class="field">
+            <span class="field-label" aria-hidden="true">&nbsp;</span>
+            <button type="button" class="btn btn-secondary" id="template-reset">Сбросить</button>
+          </div>
+        </div>
+        <p class="filter-count" id="template-count" aria-live="polite">Показано шаблонов: 8</p>
+      </section>
+
+      <section class="section" id="list" aria-labelledby="list-title">
+        <h2 id="list-title">Список шаблонов</h2>
+        <p class="section-intro">Нажмите на тег, чтобы быстро подставить его в поиск.</p>
+        <ul class="catalog-grid" id="template-catalog">
+          <li class="catalog-card" data-name="Успех" data-category="classic" data-keywords="успех победа радость получилось">
+            <img src="img/tpl-success.svg" alt="Шаблон «Успех»: радостный персонаж" width="800" height="800">
+            <div class="card-body">
+              <h3>Успех</h3>
+              <p>Когда всё получилось с первого раза.</p>
+              <p class="meta-line">Категория: классика</p>
+              <p><button type="button" class="btn btn-secondary btn-small" data-filter-tag="успех">Тег: успех</button></p>
+            </div>
+          </li>
+          <li class="catalog-card" data-name="Выбор" data-category="classic" data-keywords="выбор drake нет да сравнение">
+            <img src="img/tpl-drake.svg" alt="Шаблон «Выбор»: персонаж выбирает вариант" width="800" height="800">
+            <div class="card-body">
+              <h3>Выбор</h3>
+              <p>Для ситуаций «так не надо / вот так лучше».</p>
+              <p class="meta-line">Категория: классика</p>
+              <p><button type="button" class="btn btn-secondary btn-small" data-filter-tag="выбор">Тег: выбор</button></p>
+            </div>
+          </li>
+          <li class="catalog-card" data-name="Кот за столом" data-category="animals" data-keywords="кот животные стол недоумение">
+            <img src="img/tpl-cat.svg" alt="Шаблон «Кот за столом»" width="800" height="800">
+            <div class="card-body">
+              <h3>Кот за столом</h3>
+              <p>Когда ситуация странная, но ты в деле.</p>
+              <p class="meta-line">Категория: животные</p>
+              <p><button type="button" class="btn btn-secondary btn-small" data-filter-tag="кот">Тег: кот</button></p>
+            </div>
+          </li>
+          <li class="catalog-card" data-name="Удивлённый пёс" data-category="animals" data-keywords="пёс собака удивление шок животные">
+            <img src="img/tpl-doge.svg" alt="Шаблон «Удивлённый пёс»" width="800" height="800">
+            <div class="card-body">
+              <h3>Удивлённый пёс</h3>
+              <p>Когда не ожидал, но произошло.</p>
+              <p class="meta-line">Категория: животные</p>
+              <p><button type="button" class="btn btn-secondary btn-small" data-filter-tag="удивление">Тег: удивление</button></p>
+            </div>
+          </li>
+          <li class="catalog-card" data-name="Большой мозг" data-category="study" data-keywords="учёба мозг идея умно дедлайн">
+            <img src="img/tpl-brain.svg" alt="Шаблон «Большой мозг»" width="800" height="800">
+            <div class="card-body">
+              <h3>Большой мозг</h3>
+              <p>Когда нашёл неожиданно умное решение.</p>
+              <p class="meta-line">Категория: учёба</p>
+              <p><button type="button" class="btn btn-secondary btn-small" data-filter-tag="учёба">Тег: учёба</button></p>
+            </div>
+          </li>
+          <li class="catalog-card" data-name="This is fine" data-category="reaction" data-keywords="реакция спокойно пожар проблемы">
+            <img src="img/tpl-fine.svg" alt="Шаблон «This is fine»" width="800" height="800">
+            <div class="card-body">
+              <h3>This is fine</h3>
+              <p>Когда всё горит, а ты делаешь вид, что нормально.</p>
+              <p class="meta-line">Категория: реакция</p>
+              <p><button type="button" class="btn btn-secondary btn-small" data-filter-tag="реакция">Тег: реакция</button></p>
+            </div>
+          </li>
+          <li class="catalog-card" data-name="Ожидание" data-category="reaction" data-keywords="ожидание дедлайн загрузка реакция">
+            <img src="img/tpl-waiting.svg" alt="Шаблон «Ожидание»" width="800" height="800">
+            <div class="card-body">
+              <h3>Ожидание</h3>
+              <p>Когда ждёшь результат и пытаешься не паниковать.</p>
+              <p class="meta-line">Категория: реакция</p>
+              <p><button type="button" class="btn btn-secondary btn-small" data-filter-tag="ожидание">Тег: ожидание</button></p>
+            </div>
+          </li>
+          <li class="catalog-card" data-name="Удивление" data-category="reaction" data-keywords="удивление шок вау реакция">
+            <img src="img/tpl-surprise.svg" alt="Шаблон «Удивление»" width="800" height="800">
+            <div class="card-body">
+              <h3>Удивление</h3>
+              <p>Когда новость застала врасплох.</p>
+              <p class="meta-line">Категория: реакция</p>
+              <p><button type="button" class="btn btn-secondary btn-small" data-filter-tag="удивление">Тег: удивление</button></p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="note" aria-labelledby="note-title">
+        <h2 id="note-title">Как выбрать шаблон</h2>
+        <div class="grid-2">
+          <div>
+            <ol class="steps">
+              <li><strong>Определите ситуацию.</strong> Радость, выбор, неожиданность или учебный дедлайн.</li>
+              <li><strong>Подберите эмоцию.</strong> Картинка должна сразу передавать настроение.</li>
+              <li><strong>Оставьте место для текста.</strong> Подпись должна читаться легко.</li>
+            </ol>
+          </div>
+          <div class="info-box">
+            <h3>Следующий шаг</h3>
+            <p>Выбрали шаблон? Откройте <a href="constructor.html">конструктор</a> и добавьте свой текст и стикеры.</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <h2>МемМастер</h2>
+        <p>Учебный проект-конструктор мемов: выбирайте шаблон, добавляйте текст и стикеры, сохраняйте идею и делитесь настроением.</p>
+        <ul class="footer-contact">
+          <li><strong>Разработчик:</strong> Алексеева Ксения Аликовна</li>
+          <li><strong>E-mail:</strong> <a href="mailto:alekseeva.ksenia.study@mail.ru">alekseeva.ksenia.study@mail.ru</a></li>
+        </ul>
+      </div>
+      <div class="footer-nav-wrap">
+        <h2>Разделы сайта</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">О проекте</a></li>
+          <li><a href="templates.html">Шаблоны</a></li>
+          <li><a href="constructor.html">Конструктор</a></li>
+          <li><a href="gallery.html">Галерея</a></li>
+          <li><a href="tips.html">Советы</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="footer-form-wrap">
+        <h2>Обратная связь</h2>
+        <p>Есть идея для шаблона или нашли ошибку? Напишите нам.</p>
+        <form class="footer-form" data-validate="true" data-form-name="Форма в подвале" action="mailto:alekseeva.ksenia.study@mail.ru" method="post" enctype="text/plain" novalidate>
+          <div class="field">
+            <label for="footer-name">Имя <span class="required-mark">*</span></label>
+            <input type="text" id="footer-name" name="name" required minlength="2" autocomplete="name" placeholder="Ваше имя">
+            <span class="error-message" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="footer-email">E-mail <span class="required-mark">*</span></label>
+            <input type="email" id="footer-email" name="email" required autocomplete="email" placeholder="name@example.ru">
+            <span class="error-message" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="footer-message">Сообщение <span class="required-mark">*</span></label>
+            <textarea id="footer-message" name="message" required minlength="10" rows="4" placeholder="Ваш вопрос или предложение"></textarea>
+            <span class="error-message" aria-live="polite"></span>
+          </div>
+          <button type="submit" class="btn btn-primary">Отправить сообщение</button>
+          <div class="form-status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 «МемМастер». Учебный проект по веб-разработке.</p>
+      <p>Сделано для практики HTML, CSS и JavaScript.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
